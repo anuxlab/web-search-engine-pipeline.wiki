@@ -1,0 +1,1 @@
+<sub>Web Search Engine Pipeline Wiki · evidence snapshot 29 Nov 2026 · measured results are from the project's GitHub Actions runs; third-party figures are cited inline and listed in [References](References).</sub>
